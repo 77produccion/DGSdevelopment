@@ -1,6 +1,6 @@
-# DGS Development · Woods Bridge Road Collection
+# DGS Developments · Woods Bridge Road Collection
 
-Prototipo del sitio web de **DGS Development** (Commerce, Georgia), hecho por 77 Studio. Es un HTML estático, bilingüe (EN/ES), que sirve de referencia visual y de contenido para el desarrollo final en WordPress (Hostinger).
+Prototipo del sitio web de **DGS Developments** (Commerce, Georgia), hecho por 77 Studio. Es un HTML estático, bilingüe (EN/ES), que sirve de referencia visual y de contenido para el desarrollo final en WordPress (Hostinger).
 
 ## Cómo verlo
 
@@ -36,11 +36,21 @@ Las 6 páginas son vistas dentro del mismo archivo y se navegan por el hash de l
 - **WhatsApp:** se dejó fuera a propósito (en EE. UU. se usa el formulario). Se agrega cuando haya número confirmado.
 - **Español:** la traducción es un borrador; falta aprobación.
 - **SEO e IA:** el `<head>` ya trae Schema (Organization, residencias, FAQPage). Falta hreflang, sitemap, llms.txt, Search Console, Bing Webmaster Tools, píxel de Meta y Google Analytics.
+- **Imágenes interiores:** el cliente pide baños, habitaciones, etc. Se están produciendo en Blender; las galerías están listas para sumarlas (arrays `GALS.mo` y `GALS.bc` en el script).
 - **Video:** el bloque "The Woods Bridge Road film" espera el video final.
+
+## Feedback del cliente aplicado (10 dic 2026)
+
+- Nombre oficial: **DGS Developments** (con S), en inglés y español.
+- Monarch y Black Creek con el mismo formato de página.
+- Estadísticas (20+, 1,200+, 2025) movidas del inicio a About.
+- Video subido al inicio de The Collection; tamaños de los lotes agregados.
+- Sin créditos de arquitecto (Wile Designs, Madden); bonus room explicado.
+- Español: "lujo en el campo", "lujo moderno" y palabras en inglés en cursiva.
 
 ## Datos sin confirmar (no publicar hasta que DGS los confirme)
 
-- Qué casa va en qué lote, direcciones y acres por lote.
+- Qué casa va en cada lote. Los lotes miden 9.17, 2.00 y 1.60 acres (confirmado); la página de la colección los muestra sin asignarlos. Una Monarch va en el de 9.17; falta confirmar cuál de los otros dos lleva la segunda Monarch y cuál la Black Creek.
 - El granero de la Monarch.
 - El 30.7% de crecimiento de Jackson County (sin fuente).
 - Acabados reales (piedra, pisos, gabinetes, luminarias).
