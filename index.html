@@ -559,10 +559,13 @@ html[lang=es] body [lang=en]{display:none}
 .gi{flex:0 0 auto;height:clamp(260px,46vw,520px);scroll-snap-align:center;border:0;padding:0;background:var(--gd);position:relative;overflow:hidden;border-radius:14px}
 .gi img{height:100%;width:auto;max-width:none;transition:transform 1s,opacity .3s}
 .gi:hover img{transform:scale(1.04)}
+.gtabs{max-width:1240px;margin:26px auto 0;padding-inline:max(5vw,16px)}
+.gi .gc{position:absolute;left:12px;bottom:12px;right:64px;text-align:left;background:rgba(255,255,255,.92);color:var(--ink);font-size:13px;font-weight:500;padding:6px 10px;border-radius:6px;width:max-content;max-width:calc(100% - 76px)}
 .gi .zm{position:absolute;right:12px;bottom:12px;background:rgba(255,255,255,.92);color:var(--g);width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-size:18px}
 </style>
 <div class="band" style="padding-inline:0"><div class="wrap" style="padding-inline:max(5vw,16px)"><div class="feat-h rv"><div><p class="kick"><img src="img/roof.png" alt=""><span lang="en">Gallery</span><span lang="es">Galería</span></p><h2><span lang="en">Timeless design, inside and out.</span><span lang="es">Diseño atemporal, por dentro y por fuera.</span></h2></div>
 <div class="arrows"><button type="button" data-rail="gal" data-d="-1" aria-label="Previous">←</button><button type="button" data-rail="gal" data-d="1" aria-label="Next">→</button></div></div></div>
+<div class="gtabs chips" data-for="gal"></div>
 <div class="gal" id="gal" data-g="mo"></div>
 <p class="note" style="padding:6px max(5vw,16px) 0;max-width:1240px;margin:0 auto"><span lang="en">Tap any image to enlarge. Renderings are illustrative; final finishes may vary.</span><span lang="es">Toca una imagen para ampliarla. Renders ilustrativos; los acabados finales pueden variar.</span></p>
 </div>
@@ -636,7 +639,7 @@ html[lang=es] body [lang=en]{display:none}
 <p class="lead" style="margin-top:22px"><span lang="en">Experience the balance of modern luxury and peaceful country living in Commerce, Georgia.</span><span lang="es">Vive el equilibrio entre el lujo moderno y la tranquilidad del campo en Commerce, Georgia.</span></p>
 <p><span lang="en">Set on a spacious homesite, the Black Creek pairs elegant modern farmhouse architecture with thoughtfully planned living spaces and carefully selected high-end finishes.</span><span lang="es">En un terreno amplio, la Black Creek combina arquitectura <em>farmhouse</em> moderna con espacios bien planeados y acabados de alta gama cuidadosamente elegidos.</span></p>
 <p><span lang="en">With a focus on craftsmanship, timeless design and the beauty of its natural surroundings, this home offers comfort, privacy and room to grow. Individual exterior and interior finish selections will give the residence its own personality.</span><span lang="es">Con foco en la calidad, el diseño atemporal y la belleza natural del entorno, esta casa ofrece comodidad, privacidad y espacio para crecer. La selección de acabados exteriores e interiores le dará a la residencia su propia personalidad.</span></p></div>
-<div class="ph gable rv"><img data-par=".12" src="img/bc-porch.jpg" alt="Covered front porch of the Black Creek with double doors" loading="lazy"></div>
+<div class="ph gable rv"><img data-par=".12" src="img/bc/living-01.jpg" alt="Vaulted family room of the Black Creek with stone fireplace" loading="lazy"></div>
 </div></div>
 
 <div class="band alt"><div class="wrap">
@@ -652,8 +655,9 @@ html[lang=es] body [lang=en]{display:none}
 </div>
 </div></div>
 
-<div class="band" style="padding-inline:0"><div class="wrap" style="padding-inline:max(5vw,16px)"><div class="feat-h rv"><div><p class="kick"><img src="img/roof.png" alt=""><span lang="en">Gallery</span><span lang="es">Galería</span></p><h2><span lang="en">The charm of the countryside.</span><span lang="es">El encanto del campo.</span></h2></div>
+<div class="band" style="padding-inline:0"><div class="wrap" style="padding-inline:max(5vw,16px)"><div class="feat-h rv"><div><p class="kick"><img src="img/roof.png" alt=""><span lang="en">Gallery</span><span lang="es">Galería</span></p><h2><span lang="en">Inside the Black Creek.</span><span lang="es">Por dentro de la Black Creek.</span></h2></div>
 <div class="arrows"><button type="button" data-rail="galbc" data-d="-1" aria-label="Previous">←</button><button type="button" data-rail="galbc" data-d="1" aria-label="Next">→</button></div></div></div>
+<div class="gtabs chips" data-for="galbc"></div>
 <div class="gal" id="galbc" data-g="bc"></div>
 <p class="note" style="padding:6px max(5vw,16px) 0;max-width:1240px;margin:0 auto"><span lang="en">Tap any image to enlarge. Renderings are illustrative; final finishes may vary.</span><span lang="es">Toca una imagen para ampliarla. Renders ilustrativos; los acabados finales pueden variar.</span></p>
 </div>
@@ -858,6 +862,7 @@ footer .legal p{max-width:80ch;margin:0}
 .wa svg{width:28px;height:28px;fill:#fff}
 .wa::before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--gb);animation:pulse 2.6s infinite}
 #toast{position:fixed;left:50%;bottom:28px;z-index:80;transform:translate(-50%,140%);background:var(--ink);color:#fff;padding:14px 20px;max-width:min(460px,calc(100vw - 32px));font-size:15px;transition:transform .45s cubic-bezier(.2,.7,.2,1);box-shadow:0 10px 30px rgba(0,0,0,.25)}
+#toast:not(.on){visibility:hidden;transition:transform .45s,visibility 0s .45s}
 #toast.on{transform:translate(-50%,0)}
 #lb{position:fixed;inset:0;z-index:90;background:rgba(8,20,11,.94);display:none;align-items:center;justify-content:center;padding:60px 16px}
 #lb.on{display:flex}
@@ -930,7 +935,7 @@ function setLang(l) {
     if (el.tagName === 'OPTION') el.textContent = v; else el.placeholder = v;
   });
   $$('select[name=lang]').forEach(x => { if (!x.closest('.sent')) x.value = l; });
-  drawMq(); $$('[data-area]').forEach(renderArea); drawMaps();
+  drawMq(); $$('[data-area]').forEach(renderArea); drawMaps(); if (typeof drawGal === 'function') $$('.gal').forEach(drawGal);
   try { localStorage.setItem('dgs-lang', l); } catch (e) {}
 }
 $$('.lang button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
@@ -1013,26 +1018,53 @@ $$('[data-rail]').forEach(b => b.addEventListener('click', () => {
 
 /* gallery + lightbox */
 const GALS = {};
+/* [image, caption EN, caption ES, room] — add new renders here, in the residence they belong to */
+const ROOMS = { ext: ['Exterior', 'Exterior'], liv: ['Family room', 'Sala familiar'], kit: ['Kitchen', 'Cocina'], din: ['Dining', 'Comedor'], off: ['Office', 'Oficina'], int: ['Interior', 'Interior'] };
 GALS.mo = [
-  ['img/exterior-front.jpg', 'Front elevation', 'Fachada principal'],
-  ['img/interior-kitchen.jpg', 'Kitchen and dining', 'Cocina y comedor'],
-  ['img/exterior-angle.jpg', 'Corner view with stone chimney', 'Vista en esquina con chimenea de piedra'],
-  ['img/detail-entry.jpg', 'Covered entry and timber gable', 'Entrada cubierta y gablete de madera'],
-  ['img/detail-stair.jpg', 'Open oak staircase', 'Escalera abierta en roble'],
-  ['img/detail-stone.jpg', 'Natural stone gable', 'Gablete en piedra natural'],
-  ['img/detail-window.jpg', 'Black-framed windows to the lawn', 'Ventanales negros hacia el jardín']
+  ['img/exterior-front.jpg', 'Front elevation', 'Fachada principal', 'ext'],
+  ['img/exterior-angle.jpg', 'Corner view with stone chimney', 'Vista en esquina con chimenea de piedra', 'ext'],
+  ['img/detail-entry.jpg', 'Covered entry and timber gable', 'Entrada cubierta y gablete de madera', 'ext'],
+  ['img/detail-stone.jpg', 'Natural stone gable', 'Gablete en piedra natural', 'ext'],
+  ['img/interior-kitchen.jpg', 'Kitchen and dining', 'Cocina y comedor', 'kit'],
+  ['img/detail-window.jpg', 'Dining by black-framed windows', 'Comedor junto a ventanales negros', 'din'],
+  ['img/detail-stair.jpg', 'Open oak staircase to the loft', 'Escalera abierta en roble hacia el <em>loft</em>', 'int']
 ];
 GALS.bc = [
-  ['img/blackcreek-front.jpg', 'Front elevation with covered porch', 'Fachada con porche cubierto'],
-  ['img/bc-porch.jpg', 'Covered front porch and double doors', 'Porche frontal cubierto y puerta doble'],
-  ['img/bc-gable.jpg', 'Board-and-batten gable and metal porch roof', 'Gablete en tabla vertical y techo metálico del porche'],
-  ['img/bc-wing.jpg', 'Side wing and landscaping', 'Ala lateral y jardines']
+  ['img/blackcreek-front.jpg', 'Front elevation with covered porch', 'Fachada con porche cubierto', 'ext'],
+  ['img/bc-porch.jpg', 'Covered front porch and double doors', 'Porche frontal cubierto y puerta doble', 'ext'],
+  ['img/bc-gable.jpg', 'Board-and-batten gable and metal porch roof', 'Gablete en tabla vertical y techo metálico del porche', 'ext'],
+  ['img/bc-wing.jpg', 'Side wing and landscaping', 'Ala lateral y jardines', 'ext'],
+  ['img/bc/living-01.jpg', 'Vaulted family room with stone fireplace and built-ins', 'Sala familiar abovedada con chimenea de piedra y repisas empotradas', 'liv'],
+  ['img/bc/living-02.jpg', 'Family room open to the kitchen', 'Sala familiar abierta a la cocina', 'liv'],
+  ['img/bc/living-03.jpg', 'Family room facing the rear porch', 'Sala familiar con vista al porche trasero', 'liv'],
+  ['img/bc/kitchen-01.jpg', 'Kitchen island and range', 'Isla y estufa de la cocina', 'kit'],
+  ['img/bc/kitchen-02.jpg', 'Kitchen looking toward the dining room', 'Cocina con vista al comedor', 'kit'],
+  ['img/bc/kitchen-03.jpg', 'Kitchen with full-height cabinetry', 'Cocina con gabinetes hasta el techo', 'kit'],
+  ['img/bc/dining-01.jpg', 'Dining room with beamed tray ceiling', 'Comedor con techo de bandeja y vigas', 'din'],
+  ['img/bc/dining-02.jpg', 'Dining room open to kitchen and family room', 'Comedor abierto a la cocina y la sala', 'din'],
+  ['img/bc/dining-03.jpg', 'Dining room toward the kitchen', 'Comedor hacia la cocina', 'din'],
+  ['img/bc/office-01.jpg', 'Home office with garden views', 'Oficina con vista al jardín', 'off'],
+  ['img/bc/office-02.jpg', 'Home office', 'Oficina', 'off']
 ];
 let GAL = GALS.mo;
-$$('.gal').forEach(el => { el.innerHTML = GALS[el.dataset.g].map((g, i) => `<button class="gi" type="button" data-i="${i}" aria-label="${g[1]}"><img src="${g[0]}" alt="${g[1]}" loading="lazy"><span class="zm" aria-hidden="true">+</span></button>`).join('');
-  el.addEventListener('click', e => { const b = e.target.closest('.gi'); if (b) { GAL = GALS[el.dataset.g]; showLb(+b.dataset.i); } }); });
+const gfilter = {};
+function drawGal(el) {
+  const k = el.dataset.g, f = gfilter[k] || 'all', list = GALS[k].filter(g => f === 'all' || g[3] === f);
+  el.innerHTML = list.map((g, i) => `<button class="gi" type="button" data-i="${i}" aria-label="${g[1]}"><img src="${g[0]}" alt="${g[1]}" loading="lazy"><span class="gc">${es() ? g[2] : g[1]}</span><span class="zm" aria-hidden="true">+</span></button>`).join('');
+  el.scrollLeft = 0;
+  const tb = $(`.gtabs[data-for="${el.id}"]`);
+  if (tb) {
+    const cats = ['all', ...new Set(GALS[k].map(g => g[3]))];
+    tb.innerHTML = cats.map(c => { const n = c === 'all' ? GALS[k].length : GALS[k].filter(g => g[3] === c).length; const lab = c === 'all' ? (es() ? 'Todas' : 'All') : ROOMS[c][es() ? 1 : 0]; return `<button type="button" class="chip" data-c="${c}" aria-pressed="${c === f}">${lab} <b>${n}</b></button>`; }).join('');
+  }
+}
+$$('.gal').forEach(el => {
+  drawGal(el);
+  el.addEventListener('click', e => { const b = e.target.closest('.gi'); if (!b) return; const k = el.dataset.g, f = gfilter[k] || 'all'; GAL = GALS[k].filter(g => f === 'all' || g[3] === f); showLb(+b.dataset.i); });
+});
+$$('.gtabs').forEach(tb => tb.addEventListener('click', e => { const c = e.target.closest('.chip'); if (!c) return; const el = $('#' + tb.dataset.for); gfilter[el.dataset.g] = c.dataset.c; drawGal(el); }));
 const lb = $('#lb'); let li = 0;
-function showLb(i) { li = (i + GAL.length) % GAL.length; const g = GAL[li]; const im = $('img', lb); im.style.animation = 'none'; im.offsetHeight; im.style.animation = ''; im.src = g[0]; im.alt = g[1]; $('.cp', lb).textContent = `${li + 1} / ${GAL.length} · ${es() ? g[2] : g[1]}`; lb.classList.add('on'); $('.x', lb).focus(); }
+function showLb(i) { li = (i + GAL.length) % GAL.length; const g = GAL[li]; const im = $('img', lb); im.style.animation = 'none'; im.offsetHeight; im.style.animation = ''; im.src = g[0]; im.alt = g[1]; $('.cp', lb).textContent = `${li + 1} / ${GAL.length} · ${(es() ? g[2] : g[1]).replace(/<[^>]+>/g, '')}`; lb.classList.add('on'); $('.x', lb).focus(); }
 $('.x', lb).addEventListener('click', () => lb.classList.remove('on'));
 $('.p', lb).addEventListener('click', () => showLb(li - 1));
 $('.n', lb).addEventListener('click', () => showLb(li + 1));

@@ -36,7 +36,7 @@ Las 6 páginas son vistas dentro del mismo archivo y se navegan por el hash de l
 - **WhatsApp:** se dejó fuera a propósito (en EE. UU. se usa el formulario). Se agrega cuando haya número confirmado.
 - **Español:** la traducción es un borrador; falta aprobación.
 - **SEO e IA:** el `<head>` ya trae Schema (Organization, residencias, FAQPage). Falta hreflang, sitemap, llms.txt, Search Console, Bing Webmaster Tools, píxel de Meta y Google Analytics.
-- **Imágenes interiores:** el cliente pide baños, habitaciones, etc. Se están produciendo en Blender; las galerías están listas para sumarlas (arrays `GALS.mo` y `GALS.bc` en el script).
+- **Imágenes interiores:** Black Creek ya tiene sala familiar, cocina, comedor y oficina (`img/bc/`). Faltan habitaciones, baños y los interiores de la Monarch. Para sumar fotos: agregarlas a `GALS.mo` o `GALS.bc` en el script con su espacio (`ext`, `liv`, `kit`, `din`, `off`, `int`); los filtros de la galería se arman solos.
 - **Video:** el bloque "The Woods Bridge Road film" espera el video final.
 
 ## Feedback del cliente aplicado (10 dic 2026)
