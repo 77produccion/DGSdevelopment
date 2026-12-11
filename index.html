@@ -1019,7 +1019,7 @@ $$('[data-rail]').forEach(b => b.addEventListener('click', () => {
 /* gallery + lightbox */
 const GALS = {};
 /* [image, caption EN, caption ES, room] — add new renders here, in the residence they belong to */
-const ROOMS = { ext: ['Exterior', 'Exterior'], liv: ['Family room', 'Sala familiar'], kit: ['Kitchen', 'Cocina'], din: ['Dining', 'Comedor'], off: ['Office', 'Oficina'], int: ['Interior', 'Interior'] };
+const ROOMS = { ext: ['Exterior', 'Exterior'], liv: ['Family room', 'Sala familiar'], kit: ['Kitchen', 'Cocina'], din: ['Dining', 'Comedor'], off: ['Office', 'Oficina'], pri: ['Primary suite', 'Suite principal'], bath: ['Primary bath', 'Baño principal'], bed: ['Bedrooms', 'Habitaciones'], int: ['Interior', 'Interior'] };
 GALS.mo = [
   ['img/exterior-front.jpg', 'Front elevation', 'Fachada principal', 'ext'],
   ['img/exterior-angle.jpg', 'Corner view with stone chimney', 'Vista en esquina con chimenea de piedra', 'ext'],
@@ -1044,7 +1044,19 @@ GALS.bc = [
   ['img/bc/dining-02.jpg', 'Dining room open to kitchen and family room', 'Comedor abierto a la cocina y la sala', 'din'],
   ['img/bc/dining-03.jpg', 'Dining room toward the kitchen', 'Comedor hacia la cocina', 'din'],
   ['img/bc/office-01.jpg', 'Home office with garden views', 'Oficina con vista al jardín', 'off'],
-  ['img/bc/office-02.jpg', 'Home office', 'Oficina', 'off']
+  ['img/bc/office-02.jpg', 'Home office', 'Oficina', 'off'],
+  ['img/bc/primary-01.jpg', 'Primary suite with cathedral ceiling', 'Suite principal con techo catedral', 'pri'],
+  ['img/bc/primary-03.jpg', 'Primary suite with exposed beam', 'Suite principal con viga a la vista', 'pri'],
+  ['img/bc/primary-02.jpg', 'Primary suite with garden views', 'Suite principal con vista al jardín', 'pri'],
+  ['img/bc/closet-01.jpg', 'Walk-in closet with lit shelving', 'Vestidor con repisas iluminadas', 'pri'],
+  ['img/bc/closet-03.jpg', 'Walk-in closet', 'Vestidor', 'pri'],
+  ['img/bc/closet-02.jpg', 'Walk-in closet with shoe storage', 'Vestidor con zapatera', 'pri'],
+  ['img/bc/bath-03.jpg', 'Primary bath with freestanding tub', 'Baño principal con tina exenta', 'bath'],
+  ['img/bc/bath-01.jpg', 'Walk-in shower with bench', 'Ducha amplia con banca', 'bath'],
+  ['img/bc/bath-02.jpg', 'Primary bath vanities', 'Lavamanos del baño principal', 'bath'],
+  ['img/bc/bedroom2-01.jpg', 'Secondary bedroom', 'Habitación secundaria', 'bed'],
+  ['img/bc/bedroom2-02.jpg', 'Secondary bedroom with garden views', 'Habitación secundaria con vista al jardín', 'bed'],
+  ['img/bc/bedroom2-03.jpg', 'Secondary bedroom', 'Habitación secundaria', 'bed']
 ];
 let GAL = GALS.mo;
 const gfilter = {};
