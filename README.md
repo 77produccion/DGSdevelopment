@@ -36,7 +36,7 @@ Las 6 páginas son vistas dentro del mismo archivo y se navegan por el hash de l
 - **WhatsApp:** se dejó fuera a propósito (en EE. UU. se usa el formulario). Se agrega cuando haya número confirmado.
 - **Español:** la traducción es un borrador; falta aprobación.
 - **SEO e IA:** el `<head>` ya trae Schema (Organization, residencias, FAQPage). Falta hreflang, sitemap, llms.txt, Search Console, Bing Webmaster Tools, píxel de Meta y Google Analytics.
-- **Imágenes interiores:** Black Creek usa los renders del arquitecto (dic 2026) en `img/blackcreek/`: dos fachadas, dos vistas traseras, sala con cocina, suite, baño principal y plano en 3D. La Monarch usa los renders del arquitecto (dic 2026) en `img/monarch/`: dos fachadas, terraza trasera, entrada, *great room*, cocina, suite y baño principal. Reemplazaron los renders que había generado 77 Studio.
+- **Imágenes interiores:** Black Creek usa los renders del arquitecto (dic 2026) en `img/blackcreek/`: dos fachadas, dos vistas traseras, cocina (gabinetes lisos, elegida por el cliente), suite, baño principal y plano en 3D. La Monarch usa los renders del arquitecto (dic 2026) en `img/monarch/`: fachada en estuco y piedra (elegida por el cliente), terraza trasera, entrada, *great room*, cocina, suite y baño principal. Reemplazaron los renders que había generado 77 Studio.
 - **Video:** el bloque "The Woods Bridge Road film" espera el video final.
 
 ## Feedback del cliente aplicado (10 dic 2026)
