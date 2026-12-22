@@ -86,6 +86,27 @@ html[lang=es] body [lang=en]{display:none}
 <div><div class="m"><img src="img/roof.png" alt=""></div><div class="w">DGS Developments</div></div>
 </div>
 
+<style>
+:root{--bar:46px}
+#aprbar{position:fixed;inset:0 0 auto;height:var(--bar);z-index:55;display:flex;align-items:center;justify-content:center;gap:16px;padding:0 16px;background:var(--gold);color:#1b1505;text-decoration:none;font-size:15px;font-weight:500;white-space:nowrap}
+#aprbar b{font:700 25px/1 var(--serif);letter-spacing:-.01em}
+#aprbar .m{display:flex;align-items:center;gap:10px}
+#aprbar .go{font:600 14px var(--serif);text-transform:uppercase;letter-spacing:.04em;border-bottom:2px solid #1b1505;padding-bottom:1px}
+#aprbar small{font-size:12px}
+#aprbar .y{display:none}
+#hdr{top:var(--bar)!important}
+html{scroll-padding-top:126px!important}
+.offer{color:#fff;background:rgba(12,36,19,.86);border:1px solid #CB9A3C;border-radius:14px;padding:24px 28px;width:min(350px,100%);animation:fade 1.2s .75s both}
+.offer .t{display:block;font:600 18px/1.25 var(--serif)}
+.offer .r{display:flex;align-items:baseline;gap:8px;margin:6px 0 8px;font:700 84px/1 var(--serif);letter-spacing:-.03em;color:#ECC862;white-space:nowrap}
+.offer .r i{font:700 26px var(--serif);letter-spacing:0}
+.offer .l{display:block;font-size:13px;color:#dfe8dc;margin-bottom:16px}
+.offer .btn{width:100%;justify-content:center}
+@media(min-width:1000px){.offer{position:absolute;right:max(5vw,16px);bottom:112px}}
+@media(max-width:999px){.offer{margin-bottom:22px;padding:16px 20px}.offer .r{font-size:60px;margin:2px 0 6px}.offer .r i{font-size:22px}.offer .l{margin:0}.offer .btn{display:none}}
+@media(max-width:700px){#aprbar .x,#aprbar .go{display:none}#aprbar .y{display:inline}#aprbar{gap:8px;padding:0 8px;font-size:13px}#aprbar .m{gap:6px}#aprbar b{font-size:20px}#aprbar small{font-size:11px}}
+</style>
+<a id="aprbar" href="#contact" data-interest="presale"><span class="m"><span class="x"><span lang="en">Now offering financing at</span><span lang="es">Financiación disponible al</span></span><span class="y"><span lang="en">Financing at</span><span lang="es">Financiación al</span></span><b>5.25% APR*</b></span><small><span lang="en">*APR may vary</span><span lang="es">*El APR puede variar</span></small><span class="go"><span lang="en">Request details</span><span lang="es">Solicitar información</span></span></a>
 <div id="prog"></div>
 <header id="hdr">
 <style>
@@ -202,6 +223,7 @@ html[lang=es] body [lang=en]{display:none}
 <p class="kick" style="color:#ECC862"><img src="img/roof.png" alt=""><span>Woods Bridge Road · Commerce, Georgia</span></p>
 <h1><span lang="en"><span class="ln"><span>Refined</span></span><span class="ln"><span>Country Living.</span></span></span><span lang="es"><span class="ln"><span>Vida campestre,</span></span><span class="ln"><span>refinada.</span></span></span></h1>
 <p class="sub"><span lang="en">Three distinctive modern farmhouse residences on generous acreage, crafted with the care of custom construction by DGS Developments.</span><span lang="es">Tres residencias estilo <em>farmhouse</em> moderno en terrenos amplios, construidas con el cuidado de una obra a la medida por DGS Developments.</span></p>
+<div class="offer"><span class="t"><span lang="en">Own your home with financing at</span><span lang="es">Financia tu casa al</span></span><span class="r">5.25%<i>APR*</i></span><span class="l"><span lang="en">*APR may vary. Final design may vary.</span><span lang="es">*El APR puede variar. El diseño final puede variar.</span></span><a class="btn au" href="#contact" data-interest="presale"><span lang="en">Ask about this rate</span><span lang="es">Preguntar por esta tasa</span></a></div>
 <div class="acts"><a class="btn au" href="#woods-bridge-road"><span lang="en">Explore the Collection</span><span lang="es">Conoce la colección</span></a><a class="btn gh" href="#contact" data-interest="plans"><span lang="en">Request Floor Plans</span><span lang="es">Solicitar planos</span></a></div>
 </div>
 <span class="tag"><span lang="en">Artist's renderings</span><span lang="es">Renders ilustrativos</span></span>
@@ -361,6 +383,7 @@ html[lang=es] body [lang=en]{display:none}
 <p class="kick" style="color:#ECC862"><img src="img/roof.png" alt=""><span lang="en">The Woods Bridge Road Collection</span><span lang="es">Colección Woods Bridge Road</span></p>
 <h1><span lang="en"><span class="ln"><span>Welcome to</span></span><span class="ln"><span>Woods Bridge Road.</span></span></span><span lang="es"><span class="ln"><span>Bienvenido a</span></span><span class="ln"><span>Woods Bridge Road.</span></span></span></h1>
 <p class="sub"><span lang="en">Three distinctive residences. Timeless modern farmhouse architecture, exceptional craftsmanship and spacious homesites in Commerce, Georgia.</span><span lang="es">Tres residencias únicas. Arquitectura <em>farmhouse</em> moderna atemporal, construcción excepcional y terrenos amplios en Commerce, Georgia.</span></p>
+<div class="offer"><span class="t"><span lang="en">Own your home with financing at</span><span lang="es">Financia tu casa al</span></span><span class="r">5.25%<i>APR*</i></span><span class="l"><span lang="en">*APR may vary. Final design may vary.</span><span lang="es">*El APR puede variar. El diseño final puede variar.</span></span><a class="btn au" href="#contact" data-interest="presale"><span lang="en">Ask about this rate</span><span lang="es">Preguntar por esta tasa</span></a></div>
 <div class="acts"><a class="btn au" href="#contact" data-interest="presale"><span lang="en">Get pre-sale details</span><span lang="es">Recibir info de preventa</span></a></div>
 </div>
 <span class="tag"><span lang="en">Artist's rendering</span><span lang="es">Render ilustrativo</span></span>
@@ -460,7 +483,7 @@ html[lang=es] body [lang=en]{display:none}
 <tr><th><span lang="en">Outdoor living</span><span lang="es">Vida al aire libre</span></th><td data-l="The Monarch"><span lang="en">Covered patio,</span><span lang="es">Patio cubierto,</span> <span class="nw">395 sq ft</span></td><td data-l="The Black Creek"><span lang="en">Front porch 318 sq ft; rear porch 416 sq ft with wood-burning fireplace and grill</span><span lang="es">Porche frontal de 318 pies²; porche trasero de 416 pies² con chimenea de leña y parrilla</span></td></tr>
 <tr><th><span lang="en">Signature spaces</span><span lang="es">Espacios destacados</span></th><td data-l="The Monarch"><span lang="en">Great room, kitchen with pantry, office or library, mud room, primary suite, loft and bonus room</span><span lang="es"><em>Great room</em>, cocina con despensa, oficina o biblioteca, <em>mud room</em>, suite principal, <em>loft</em> y <em>bonus room</em></span></td><td data-l="The Black Creek"><span lang="en">4 bedrooms, office, vaulted family room with fireplace, island kitchen with flat-panel cabinetry, primary suite with cathedral ceiling</span><span lang="es">4 habitaciones, oficina, sala familiar con techo abovedado y chimenea, cocina con isla y gabinetes lisos, suite principal con techo catedral</span></td></tr>
 <tr><th><span lang="en">Anticipated price</span><span lang="es">Precio estimado</span></th><td data-l="The Monarch"><strong class="nw">≈ $1.2 million</strong></td><td data-l="The Black Creek"><strong><span lang="en">Mid-to-high $700,000s</span><span lang="es">Entre USD 700,000 y 800,000</span></strong></td></tr>
-<tr><th><span lang="en">Financing</span><span lang="es">Financiación</span></th><td data-l="The Monarch"><strong class="nw">5.25% APR*</strong></td><td data-l="The Black Creek"><strong class="nw">5.25% APR*</strong></td></tr>
+<tr><th><span lang="en">Financing</span><span lang="es">Financiación</span></th><td data-l="The Monarch"><span class="apr" style="margin:0">5.25% APR*</span></td><td data-l="The Black Creek"><span class="apr" style="margin:0">5.25% APR*</span></td></tr>
 </tbody></table></div>
 <p class="note" style="margin-top:14px"><span lang="en">Areas per architectural plans. Pricing is projected and subject to change. *APR may vary. Final design may vary.</span><span lang="es">Áreas según los planos arquitectónicos. Los precios son proyectados y pueden cambiar. *El APR puede variar. El diseño final puede variar.</span></p>
 </div></div>
@@ -511,6 +534,7 @@ html[lang=es] body [lang=en]{display:none}
 <p class="kick" style="color:#ECC862"><img src="img/roof.png" alt=""><span lang="en">Monarch Residence · Woods Bridge Road</span><span lang="es">Residencia Monarch · Woods Bridge Road</span></p>
 <h1><span lang="en"><span class="ln"><span>Your private</span></span><span class="ln"><span>country estate.</span></span></span><span lang="es"><span class="ln"><span>Lujo</span></span><span class="ln"><span>en el campo.</span></span></span></h1>
 <p class="sub"><span lang="en">Timeless architecture. Estate-style living. Two stories in smooth stucco, natural stone and warm timber.</span><span lang="es">Arquitectura atemporal. Vida de hacienda. Dos pisos en estuco liso, piedra natural y madera cálida.</span></p>
+<div class="offer"><span class="t"><span lang="en">Own your home with financing at</span><span lang="es">Financia tu casa al</span></span><span class="r">5.25%<i>APR*</i></span><span class="l"><span lang="en">*APR may vary. Final design may vary.</span><span lang="es">*El APR puede variar. El diseño final puede variar.</span></span><a class="btn au" href="#contact" data-interest="monarch"><span lang="en">Ask about this rate</span><span lang="es">Preguntar por esta tasa</span></a></div>
 <div class="acts"><a class="btn au" href="#contact" data-interest="monarch"><span lang="en">Request Exclusive Details</span><span lang="es">Solicitar detalles exclusivos</span></a></div>
 </div>
 <span class="tag"><span lang="en">Artist's rendering</span><span lang="es">Render ilustrativo</span></span>
@@ -522,7 +546,7 @@ html[lang=es] body [lang=en]{display:none}
 .specs div:first-child{border-left:0}
 .specs b{display:block;font:500 clamp(26px,2.8vw,38px)/1.1 var(--serif);white-space:nowrap}
 .specs span{font-size:13px;color:#cbd9c9}
-.apr{display:inline-block;margin-top:4px;font-size:13px;font-weight:600;color:var(--gb)}
+.apr{display:inline-block;margin-top:10px;padding:7px 12px;border-radius:6px;background:var(--gold);color:#1b1505;font:700 20px/1 var(--serif);white-space:nowrap}
 .specnote{margin:0;max-width:none;padding:10px max(5vw,16px);font-size:12px;color:var(--mut);background:var(--alt);text-align:right}
 @media(max-width:820px){.specs{grid-template-columns:repeat(2,minmax(0,1fr))}.specs div{border-top:1px solid rgba(255,255,255,.15)}.specs div:nth-child(odd){border-left:0}.specs div:last-child{grid-column:1/-1}}
 </style>
@@ -531,9 +555,8 @@ html[lang=es] body [lang=en]{display:none}
 <div><b>2</b><span lang="en">stories</span><span lang="es">pisos</span></div>
 <div><b>538</b><span lang="en">sq ft garage</span><span lang="es">pies² de garaje</span></div>
 <div><b>395</b><span lang="en">sq ft covered patio</span><span lang="es">pies² de patio cubierto</span></div>
-<div><b>≈ $1.2M</b><span lang="en">anticipated price · 5.25% APR*</span><span lang="es">precio estimado · 5.25% APR*</span></div>
+<div><b>≈ $1.2M</b><span lang="en">anticipated price</span><span lang="es">precio estimado</span></div>
 </div>
-<p class="specnote"><span lang="en">*APR may vary. Final design may vary.</span><span lang="es">*El APR puede variar. El diseño final puede variar.</span></p>
 
 <div class="band"><div class="wrap vis">
 <div class="rv"><p class="kick"><img src="img/roof.png" alt=""><span lang="en">An extraordinary setting</span><span lang="es">Un entorno extraordinario</span></p>
@@ -614,6 +637,7 @@ html[lang=es] body [lang=en]{display:none}
 <p class="kick" style="color:#ECC862"><img src="img/roof.png" alt=""><span lang="en">Black Creek Residence · Woods Bridge Road</span><span lang="es">Residencia Black Creek · Woods Bridge Road</span></p>
 <h1><span lang="en"><span class="ln"><span>Luxury living,</span></span><span class="ln"><span>room to breathe.</span></span></span><span lang="es"><span class="ln"><span>Lujo con espacio</span></span><span class="ln"><span>para respirar.</span></span></span></h1>
 <p class="sub"><span lang="en">The charm of the countryside. The comfort of modern design. All on one beautifully planned level.</span><span lang="es">El encanto del campo. La comodidad del diseño moderno. Todo en una sola planta, muy bien pensada.</span></p>
+<div class="offer"><span class="t"><span lang="en">Own your home with financing at</span><span lang="es">Financia tu casa al</span></span><span class="r">5.25%<i>APR*</i></span><span class="l"><span lang="en">*APR may vary. Final design may vary.</span><span lang="es">*El APR puede variar. El diseño final puede variar.</span></span><a class="btn au" href="#contact" data-interest="blackcreek"><span lang="en">Ask about this rate</span><span lang="es">Preguntar por esta tasa</span></a></div>
 <div class="acts"><a class="btn au" href="#contact" data-interest="blackcreek"><span lang="en">Request Pricing, Plans &amp; Availability</span><span lang="es">Solicitar precios, planos y disponibilidad</span></a></div>
 </div>
 <span class="tag"><span lang="en">Artist's rendering</span><span lang="es">Render ilustrativo</span></span>
@@ -624,9 +648,8 @@ html[lang=es] body [lang=en]{display:none}
 <div><b>1</b><span lang="en">level</span><span lang="es">planta</span></div>
 <div><b>620</b><span lang="en">sq ft 2-car garage</span><span lang="es">pies² de garaje (2 carros)</span></div>
 <div><b>734</b><span lang="en">sq ft front &amp; rear porches</span><span lang="es">pies² de porches</span></div>
-<div><b class="nw">$700Ks</b><span lang="en">mid-to-high, anticipated · 5.25% APR*</span><span lang="es">precio estimado · 5.25% APR*</span></div>
+<div><b class="nw">$700Ks</b><span lang="en">mid-to-high, anticipated</span><span lang="es">precio estimado</span></div>
 </div>
-<p class="specnote"><span lang="en">*APR may vary. Final design may vary.</span><span lang="es">*El APR puede variar. El diseño final puede variar.</span></p>
 
 <style>
 .feats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:40px}
